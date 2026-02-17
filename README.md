@@ -1,37 +1,37 @@
-# Prototype interactif en C# – Raylib
+# Interactive prototype in C# – Raylib
 
-Ce projet est un mini‑jeu interactif développé en C# avec la bibliothèque Raylib.  
-Le joueur contrôle un personnage qui doit attraper des rectangles en mouvement pour marquer des points avant la fin du chrono.
+This project is an interactive mini-game developed in C# using the Raylib library.  
+The player controls a character who must catch moving rectangles to score points before time runs out.
 
-## 🎮 Fonctionnalités
-- Déplacement du joueur en temps réel
-- Gestion des collisions via `CheckCollisionRecs`
-- Système de score dynamique
-- Chronomètre intégré
-- Effets sonores (musique + bip de collision)
-- Objets ennemis avec vitesses, couleurs et valeurs différentes
-- Architecture orientée objet (classe `Enemie`)
+## 🎮 Features
+- Real-time player movement
+- Collision management via `CheckCollisionRecs`
+- Dynamic scoring system
+- Built-in timer
+- Sound effects (music + collision beep)
+- Enemy objects with different speeds, colors, and values
+- Object-oriented architecture (`Enemy` class)
 
-## 🧩 Technologies utilisées
+## 🧩 Technologies used
 - C#
 - Raylib-cs
-- Programmation orientée objet
-- Gestion d’événements clavier
-- Rendu 2D temps réel
+- Object-oriented programming
+- Keyboard event management
+- Real-time 2D rendering
 
-## 🚀 Lancer le projet
-1. Installer .NET 8 ou supérieur  
-2. Installer Raylib-cs :  
-   `dotnet add package Raylib-cs`
-3. Lancer le jeu :  
-   `dotnet run`
+## 🚀 Launching the project
+1. Install .NET 8 or higher
+2. Install Raylib-cs:
+`dotnet add package Raylib-cs`
+3. Launch the game:
+`dotnet run`
 
-## 📁 Structure du projet
-- `Program.cs` — logique principale du jeu
-- `Enemie` — classe représentant les objets à attraper
-- `music.mp3` — musique de fond
-- `beep.mp3` — son de collision
-- `2.png` — texture du joueur
+## 📁 Project structure
+- `Program.cs` — main game logic
+- `Enemie` — class representing objects to catch
+- `music.mp3` — background music
+- `beep.mp3` — collision sound
+- `2.png` — player texture
 
-## 📜 Licence
-Projet sous licence MIT.
+## 📜 License
+Project licensed under MIT.
