@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "XfdAISz5088=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\cyranic\\Documents\\jeu\\program.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\cyranic\\.nuget\\packages\\raylib-cs\\7.0.2\\raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
